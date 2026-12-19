@@ -1,0 +1,1071 @@
+{
+ "sources": {
+  "llm26": "https://genai.owasp.org/top-10-for-llm-applications-2026/",
+  "llm25": "https://genai.owasp.org/llm-top-10/",
+  "llm01": "https://genai.owasp.org/llm2026/llm012026-prompt-injection/",
+  "llm02": "https://genai.owasp.org/llm2026/llm022026-sensitive-information-disclosure/",
+  "llm03": "https://genai.owasp.org/llm2026/llm032026-excessive-agency/",
+  "llm04": "https://genai.owasp.org/llm2026/llm042026-supply-chain/",
+  "llm05": "https://genai.owasp.org/llm2026/llm052026-data-and-model-poisoning/",
+  "llm06": "https://genai.owasp.org/llm2026/llm062026-unbounded-consumption/",
+  "llm07": "https://genai.owasp.org/llm2026/llm072026-misinformation/",
+  "llm08": "https://genai.owasp.org/llm2026/llm082026-hidden-context-exposure/",
+  "llm09": "https://genai.owasp.org/llm2026/llm092026-vector-and-embedding-weaknesses/",
+  "llm10": "https://genai.owasp.org/llm2026/llm102026-improper-output-handling/",
+  "asi": "https://genai.owasp.org/top-10-for-agentic-applications-2026/",
+  "aix0": "https://owaspai.org/docs/ai_security_overview/",
+  "aix1": "https://owaspai.org/docs/1_general_controls/",
+  "aix2": "https://owaspai.org/docs/2_threats_through_use/",
+  "aix4": "https://owaspai.org/docs/4_runtime_application_security_threats/",
+  "aix5": "https://owaspai.org/docs/5_testing/",
+  "atlas": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/README.md",
+  "nist-aml": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+  "nist-zt": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-207.pdf",
+  "nist-ir": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r3.pdf",
+  "nist-core": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+  "mcp": "https://modelcontextprotocol.io/specification/2025-06-18/basic/security_best_practices",
+  "maestro": "https://cloudsecurityalliance.org/blog/2025/02/06/agentic-ai-threat-modeling-framework-maestro",
+  "aicm": "https://cloudsecurityalliance.org/artifacts/ai-controls-matrix",
+  "mit": "https://airisk.mit.edu/",
+  "aiact": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "iso42001": "https://webstore.iec.ch/en/publication/90574",
+  "iso23894": "https://webstore.iec.ch/en/publication/82914",
+  "iso5338": "https://www.evs.ee/en/iso-iec-5338-2023",
+  "iso27005": "https://www.evs.ee/en/iso-iec-27005-2022",
+  "secai": "https://lecbyo.files.cmp.optimizely.com/download/856bb680aa9f11f09c4adeeca108c729",
+  "taise": "https://cloudsecurityalliance.org/taise/",
+  "aisp": "https://dam.exin.com/api/&request=asset.permadownload&acces=view&id=8476&type=original&token=1b6db409175704c49f7aff44ea3dbec0587a408478a2a9afda7d174862f0ca3b",
+  "aaism": "https://www.isaca.org/-/media/files/isacadp/project/isaca/certification/aaism/aaism-exam-candidate-guide.pdf",
+  "aaism-outline": "https://www.isaca.org/credentialing/aaism/aaism-exam-content-outline"
+ },
+ "facts": [
+  {
+   "claim": "OWASP LLM 2026 no. 1",
+   "source": "llm26",
+   "quote": "LLM01:2026 Prompt Injection",
+   "in": [
+    "| LLM01 | **Prompt Injection** |"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2026 no. 2",
+   "source": "llm26",
+   "quote": "LLM02:2026 Sensitive Information Disclosure",
+   "in": [
+    "| LLM02 | **Sensitive Information Disclosure** |"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2026 no. 3",
+   "source": "llm26",
+   "quote": "LLM03:2026 Excessive Agency",
+   "in": [
+    "| LLM03 | **Excessive Agency** |"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2026 no. 4",
+   "source": "llm26",
+   "quote": "LLM04:2026 Supply Chain",
+   "in": [
+    "| LLM04 | **Supply Chain** |"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2026 no. 5",
+   "source": "llm26",
+   "quote": "LLM05:2026 Data and Model Poisoning",
+   "in": [
+    "| LLM05 | **Data and Model Poisoning** |"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2026 no. 6",
+   "source": "llm26",
+   "quote": "LLM06:2026 Unbounded Consumption",
+   "in": [
+    "| LLM06 | **Unbounded Consumption** |"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2026 no. 7",
+   "source": "llm26",
+   "quote": "LLM07:2026 Misinformation",
+   "in": [
+    "| LLM07 | **Misinformation** |"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2026 no. 8",
+   "source": "llm26",
+   "quote": "LLM08:2026 Hidden Context Exposure",
+   "in": [
+    "| LLM08 | **Hidden Context Exposure** |"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2026 no. 9",
+   "source": "llm26",
+   "quote": "LLM09:2026 Vector and Embedding Weaknesses",
+   "in": [
+    "| LLM09 | **Vector and Embedding Weaknesses** |"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2026 no. 10",
+   "source": "llm26",
+   "quote": "LLM10:2026 Improper Output Handling",
+   "in": [
+    "| LLM10 | **Improper Output Handling** |"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2025 no. 1",
+   "source": "llm25",
+   "quote": "LLM01:2025 Prompt Injection",
+   "in": [
+    "**Prompt Injection** | LLM01"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2025 no. 2",
+   "source": "llm25",
+   "quote": "LLM02:2025 Sensitive Information Disclosure",
+   "in": [
+    "**Sensitive Information Disclosure** | LLM02"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2025 no. 6",
+   "source": "llm25",
+   "quote": "LLM06:2025 Excessive Agency",
+   "in": [
+    "**Excessive Agency** | LLM06"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2025 no. 3",
+   "source": "llm25",
+   "quote": "LLM03:2025 Supply Chain",
+   "in": [
+    "**Supply Chain** | LLM03"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2025 no. 4",
+   "source": "llm25",
+   "quote": "LLM04:2025 Data and Model Poisoning",
+   "in": [
+    "**Data and Model Poisoning** | LLM04"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2025 no. 10",
+   "source": "llm25",
+   "quote": "LLM10:2025 Unbounded Consumption",
+   "in": [
+    "**Unbounded Consumption** | LLM10"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2025 no. 9",
+   "source": "llm25",
+   "quote": "LLM09:2025 Misinformation",
+   "in": [
+    "**Misinformation** | LLM09"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2025 no. 7",
+   "source": "llm25",
+   "quote": "LLM07:2025 System Prompt Leakage",
+   "in": [
+    "**Hidden Context Exposure** | LLM07"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2025 no. 8",
+   "source": "llm25",
+   "quote": "LLM08:2025 Vector and Embedding Weaknesses",
+   "in": [
+    "**Vector and Embedding Weaknesses** | LLM08"
+   ]
+  },
+  {
+   "claim": "OWASP LLM 2025 no. 5",
+   "source": "llm25",
+   "quote": "LLM05:2025 Improper Output Handling",
+   "in": [
+    "**Improper Output Handling** | LLM05"
+   ]
+  },
+  {
+   "claim": "OWASP agentic no. 1",
+   "source": "asi",
+   "quote": "ASI01: Agent Goal Hijack",
+   "in": [
+    "ASI01 Agent Goal Hijack"
+   ]
+  },
+  {
+   "claim": "OWASP agentic no. 2",
+   "source": "asi",
+   "quote": "ASI02: Tool Misuse",
+   "in": [
+    "ASI02 Tool Misuse"
+   ]
+  },
+  {
+   "claim": "OWASP agentic no. 3",
+   "source": "asi",
+   "quote": "ASI03: Identity",
+   "in": [
+    "ASI03 Identity"
+   ]
+  },
+  {
+   "claim": "OWASP agentic no. 4",
+   "source": "asi",
+   "quote": "ASI04: Agentic Supply Chain",
+   "in": [
+    "ASI04 Agentic Supply Chain"
+   ]
+  },
+  {
+   "claim": "OWASP agentic no. 5",
+   "source": "asi",
+   "quote": "ASI05: Unexpected Code Execution",
+   "in": [
+    "ASI05 Unexpected Code Execution"
+   ]
+  },
+  {
+   "claim": "OWASP agentic no. 6",
+   "source": "asi",
+   "quote": "ASI06: Memory &",
+   "in": [
+    "ASI06 Memory and Context Poisoning"
+   ]
+  },
+  {
+   "claim": "OWASP agentic no. 7",
+   "source": "asi",
+   "quote": "ASI07: Insecure Inter-Agent Communication",
+   "in": [
+    "ASI07 Insecure Inter-Agent Communication"
+   ]
+  },
+  {
+   "claim": "OWASP agentic no. 8",
+   "source": "asi",
+   "quote": "ASI08: Cascading Failures",
+   "in": [
+    "ASI08 Cascading Failures"
+   ]
+  },
+  {
+   "claim": "OWASP agentic no. 9",
+   "source": "asi",
+   "quote": "ASI09: Human-Agent Trust Exploitation",
+   "in": [
+    "ASI09 Human-Agent Trust Exploitation"
+   ]
+  },
+  {
+   "claim": "OWASP agentic no. 10",
+   "source": "asi",
+   "quote": "ASI10: Rogue Agents",
+   "in": [
+    "ASI10 Rogue Agents"
+   ]
+  },
+  {
+   "claim": "Jailbreaking",
+   "source": "llm01",
+   "quote": "Jailbreaking is the subset of prompt injection where the attacker's goal is to make the model violate its safety protocols",
+   "in": [
+    "make the model violate its safety protocols"
+   ]
+  },
+  {
+   "claim": "No reliable prevention",
+   "source": "llm01",
+   "quote": "no reliable prevention mechanism exists today",
+   "in": [
+    "no reliable prevention mechanism exists today"
+   ]
+  },
+  {
+   "claim": "Root causes of excessive agency",
+   "source": "llm03",
+   "quote": "Excessive functionality. Excessive permissions. Excessive autonomy",
+   "in": [
+    "Excessive functionality, permissions and autonomy"
+   ]
+  },
+  {
+   "claim": "Document agent that can delete",
+   "source": "llm03",
+   "quote": "grant an LLM agent the ability to read documents from a repository",
+   "in": [
+    "OWASP gives this very example"
+   ]
+  },
+  {
+   "claim": "Model cards don't prove origin",
+   "source": "llm04",
+   "quote": "Model Cards document a model but do not prove its origin",
+   "in": [
+    "document a model but do not prove its origin"
+   ]
+  },
+  {
+   "claim": "Look-alike suppliers",
+   "source": "llm04",
+   "quote": "a compromised or lookalike supplier account",
+   "in": [
+    "look-alike models and compromised supplier accounts"
+   ]
+  },
+  {
+   "claim": "Slopsquatting",
+   "source": "llm04",
+   "quote": "which attackers register in advance (\"slopsquatting\")",
+   "in": [
+    "slopsquatting"
+   ]
+  },
+  {
+   "claim": "Pickle",
+   "source": "llm04",
+   "quote": "Python pickle, which can execute arbitrary code on load",
+   "in": [
+    "Pickle files can run code when they're loaded"
+   ]
+  },
+  {
+   "claim": "Data poisoning",
+   "source": "llm05",
+   "quote": "pre-training, fine-tuning, or embedding data is tampered with",
+   "in": [
+    "manipulation of pre-training, fine-tuning or embedding data"
+   ]
+  },
+  {
+   "claim": "Backdoor trigger",
+   "source": "llm05",
+   "quote": "may leave model behavior untouched until a trigger causes it to change",
+   "in": [
+    "Normal behaviour until a certain trigger appears"
+   ]
+  },
+  {
+   "claim": "Transfer of compromise",
+   "source": "llm05",
+   "quote": "Transfer learning / model reuse",
+   "in": [
+    "transfer learning attack"
+   ]
+  },
+  {
+   "claim": "Denial of wallet",
+   "source": "llm06",
+   "quote": "Denial of Wallet (DoW)",
+   "in": [
+    "denial of wallet"
+   ]
+  },
+  {
+   "claim": "Extraction by API",
+   "source": "llm06",
+   "quote": "Exposure of logits and log-probabilities significantly accelerates extraction",
+   "in": [
+    "Exact values help with extraction, inversion and evasion"
+   ]
+  },
+  {
+   "claim": "Overreliance under misinformation",
+   "source": "llm07",
+   "quote": "Overreliance remains a key factor",
+   "in": [
+    "OWASP deals with overreliance under misinformation"
+   ]
+  },
+  {
+   "claim": "Hidden context is discoverable",
+   "source": "llm08",
+   "quote": "design under the assumption that hidden context is discoverable",
+   "in": [
+    "hidden context is discoverable"
+   ]
+  },
+  {
+   "claim": "Severity depends on contents",
+   "source": "llm08",
+   "quote": "Severity tracks what is placed in hidden context and how the application relies on it",
+   "in": [
+    "by what's in the hidden context and how the application relies on it"
+   ]
+  },
+  {
+   "claim": "Embedding inversion",
+   "source": "llm09",
+   "quote": "Stored embeddings can be inverted to recover source text",
+   "in": [
+    "OWASP names embedding inversion as a risk"
+   ]
+  },
+  {
+   "claim": "Cross-tenant leakage",
+   "source": "llm09",
+   "quote": "Cross-Tenant Leakage via Shared Similarity Search",
+   "in": [
+    "cross-context leaks between tenants"
+   ]
+  },
+  {
+   "claim": "Model as any other user",
+   "source": "llm10",
+   "quote": "Treat the model as any other user, adopting a zero-trust approach",
+   "in": [
+    "treating the model like any other user, with zero trust"
+   ]
+  },
+  {
+   "claim": "Markdown images",
+   "source": "llm10",
+   "quote": "Markdown images, link previews, iframes",
+   "in": [
+    "block external images"
+   ]
+  },
+  {
+   "claim": "GUARD",
+   "source": "aix0",
+   "quote": "The five steps - G.U.A.R.D",
+   "in": [
+    "Govern, Understand, Adapt, Reduce, Demonstrate"
+   ]
+  },
+  {
+   "claim": "Adapt",
+   "source": "aix0",
+   "quote": "Adapt your security practices to include AI security assets",
+   "in": [
+    "extending your existing security practice"
+   ]
+  },
+  {
+   "claim": "Reduce",
+   "source": "aix0",
+   "quote": "Reduce potential impact by minimizing or obfuscating sensitive data and limiting the impact of unwanted behaviour",
+   "in": [
+    "limiting data and the model's possible impact"
+   ]
+  },
+  {
+   "claim": "Layer 1",
+   "source": "aix2",
+   "quote": "Layer 1 – Model alignment",
+   "in": [
+    "1. **Model alignment**"
+   ]
+  },
+  {
+   "claim": "Layer 2",
+   "source": "aix2",
+   "quote": "Layer 2 – Prompt injection I/O handling",
+   "in": [
+    "2. **Prompt injection I/O handling**"
+   ]
+  },
+  {
+   "claim": "Layer 3",
+   "source": "aix2",
+   "quote": "Layer 3 – Human oversight",
+   "in": [
+    "3. **Human oversight**"
+   ]
+  },
+  {
+   "claim": "Layer 4",
+   "source": "aix2",
+   "quote": "Layer 4 – Automated oversight",
+   "in": [
+    "4. **Automated oversight**"
+   ]
+  },
+  {
+   "claim": "Layer 5",
+   "source": "aix2",
+   "quote": "Layer 5 – User-based least privilege",
+   "in": [
+    "5. **User-based least privilege**"
+   ]
+  },
+  {
+   "claim": "Layer 6",
+   "source": "aix2",
+   "quote": "Layer 6 – Intent-based least privilege",
+   "in": [
+    "6. **Intent-based least privilege**"
+   ]
+  },
+  {
+   "claim": "Layer 7",
+   "source": "aix2",
+   "quote": "Layer 7 – Just-in-time authorization",
+   "in": [
+    "7. **Just-in-time authorization**"
+   ]
+  },
+  {
+   "claim": "No layer is sufficient",
+   "source": "aix2",
+   "quote": "None of these layers is sufficient by itself",
+   "in": [
+    "No layer is enough by itself"
+   ]
+  },
+  {
+   "claim": "Approval fatigue",
+   "source": "aix2",
+   "quote": "approval fatigue",
+   "in": [
+    "approval fatigue"
+   ]
+  },
+  {
+   "claim": "Zero-knowledge",
+   "source": "aix2",
+   "quote": "Zero-knowledge Evasion - when no access to model internals",
+   "in": [
+    "Zero-knowledge"
+   ]
+  },
+  {
+   "claim": "Perfect-knowledge",
+   "source": "aix2",
+   "quote": "Perfect-knowledge Evasion - when knowing the model internals",
+   "in": [
+    "Perfect-knowledge"
+   ]
+  },
+  {
+   "claim": "Practises on a similar model",
+   "source": "aix2",
+   "quote": "Transfer attack - preparing attack inputs using a similar model",
+   "in": [
+    "Practises on a similar model"
+   ]
+  },
+  {
+   "claim": "Partial-knowledge",
+   "source": "aix2",
+   "quote": "Partial-knowledge Evasion - when knowing some of the model internals",
+   "in": [
+    "Partial-knowledge"
+   ]
+  },
+  {
+   "claim": "Evasion after poisoning",
+   "source": "aix2",
+   "quote": "Evasion after poisoning",
+   "in": [
+    "Evasion after poisoning"
+   ]
+  },
+  {
+   "claim": "Obscure confidence",
+   "source": "aix2",
+   "quote": "#OBSCURE CONFIDENCE",
+   "in": [
+    "Obscure confidence"
+   ]
+  },
+  {
+   "claim": "AI resource exhaustion",
+   "source": "aix2",
+   "quote": "AI resource exhaustion",
+   "in": [
+    "AI resource exhaustion"
+   ]
+  },
+  {
+   "claim": "Watermark",
+   "source": "aix2",
+   "quote": "#MODEL WATERMARKING",
+   "in": [
+    "Watermark"
+   ]
+  },
+  {
+   "claim": "Short retain",
+   "source": "aix1",
+   "quote": "Remove or anonymize data once it is no longer needed",
+   "in": [
+    "SHORT RETAIN limits"
+   ]
+  },
+  {
+   "claim": "Data controls",
+   "source": "aix1",
+   "quote": "#DATA MINIMIZE #ALLOWED DATA #SHORT RETAIN #OBFUSCATE TRAINING DATA",
+   "in": [
+    "Data minimise, allowed data, short retain, obfuscate training data"
+   ]
+  },
+  {
+   "claim": "Augmentation data manipulation",
+   "source": "aix4",
+   "quote": "Augmentation data manipulation",
+   "in": [
+    "augmentation data manipulation"
+   ]
+  },
+  {
+   "claim": "Runtime model poisoning",
+   "source": "aix4",
+   "quote": "Direct runtime model poisoning",
+   "in": [
+    "Development or **runtime**"
+   ]
+  },
+  {
+   "claim": "Predictive tests",
+   "source": "aix5",
+   "quote": "Key Predictive AI threats to test for",
+   "in": [
+    "| Evasion | Prompt injection |"
+   ]
+  },
+  {
+   "claim": "Generative tests",
+   "source": "aix5",
+   "quote": "Sensitive data output from model",
+   "in": [
+    "| Model exfiltration | Sensitive data output |"
+   ]
+  },
+  {
+   "claim": "Insecure output test",
+   "source": "aix5",
+   "quote": "Insecure Output Handling",
+   "in": [
+    "| Model poisoning | Insecure output handling |"
+   ]
+  },
+  {
+   "claim": "garak",
+   "source": "aix5",
+   "quote": "Garak",
+   "in": [
+    "garak"
+   ]
+  },
+  {
+   "claim": "ATLAS and ATT&CK",
+   "source": "atlas",
+   "quote": "ATT&CK",
+   "in": [
+    "modelled on ATT&CK"
+   ]
+  },
+  {
+   "claim": "NIST goals",
+   "source": "nist-aml",
+   "quote": "availability breakdown, integrity violation, and privacy compromise",
+   "in": [
+    "Availability breakdown, integrity violation, privacy compromise"
+   ]
+  },
+  {
+   "claim": "Misuse enablement",
+   "source": "nist-aml",
+   "quote": "additional category of AML attack relevant to GenAI of misuse enablement",
+   "in": [
+    "misuse enablement"
+   ]
+  },
+  {
+   "claim": "Robustness costs accuracy",
+   "source": "nist-aml",
+   "quote": "inherent trade-off between robustness and accuracy",
+   "in": [
+    "can cost accuracy"
+   ]
+  },
+  {
+   "claim": "Zero trust",
+   "source": "nist-zt",
+   "quote": "no implicit trust granted to assets or user accounts based solely on their physical or network location",
+   "in": [
+    "no implicit trust based on location or ownership"
+   ]
+  },
+  {
+   "claim": "Incident response and the CSF",
+   "source": "nist-ir",
+   "quote": "CSF 2.0 Functions",
+   "in": [
+    "By the functions of the Cybersecurity Framework 2.0"
+   ]
+  },
+  {
+   "claim": "NIST AI RMF Govern",
+   "source": "nist-core",
+   "quote": "GOVERN is a cross-cutting function",
+   "in": [
+    "runs across the other three"
+   ]
+  },
+  {
+   "claim": "MCP tokens",
+   "source": "mcp",
+   "quote": "MUST NOT accept any tokens that were not explicitly issued for the MCP server",
+   "in": [
+    "MCP servers must not accept tokens that weren't explicitly issued for them"
+   ]
+  },
+  {
+   "claim": "Token passthrough",
+   "source": "mcp",
+   "quote": "\"Token passthrough\" is an anti-pattern",
+   "in": [
+    "Token passthrough, which the specification forbids"
+   ]
+  },
+  {
+   "claim": "Confused deputy",
+   "source": "mcp",
+   "quote": "Confused Deputy Problem",
+   "in": [
+    "confused deputy"
+   ]
+  },
+  {
+   "claim": "MAESTRO layer 1",
+   "source": "maestro",
+   "quote": "Layer 1: Foundation Models",
+   "in": [
+    "Foundation Models"
+   ]
+  },
+  {
+   "claim": "MAESTRO layer 2",
+   "source": "maestro",
+   "quote": "Layer 2: Data Operations",
+   "in": [
+    "Data Operations"
+   ]
+  },
+  {
+   "claim": "MAESTRO layer 3",
+   "source": "maestro",
+   "quote": "Layer 3: Agent Frameworks",
+   "in": [
+    "Agent Frameworks"
+   ]
+  },
+  {
+   "claim": "MAESTRO layer 4",
+   "source": "maestro",
+   "quote": "Layer 4: Deployment and Infrastructure",
+   "in": [
+    "Deployment and Infrastructure"
+   ]
+  },
+  {
+   "claim": "MAESTRO layer 5",
+   "source": "maestro",
+   "quote": "Layer 5: Evaluation and Observability",
+   "in": [
+    "Evaluation and Observability"
+   ]
+  },
+  {
+   "claim": "MAESTRO layer 6",
+   "source": "maestro",
+   "quote": "Layer 6: Security and Compliance",
+   "in": [
+    "Security and Compliance"
+   ]
+  },
+  {
+   "claim": "MAESTRO layer 7",
+   "source": "maestro",
+   "quote": "Layer 7: Agent Ecosystem",
+   "in": [
+    "Agent Ecosystem"
+   ]
+  },
+  {
+   "claim": "AICM size",
+   "source": "aicm",
+   "quote": "243 control objectives distributed across 18 security domains",
+   "in": [
+    "CSA describes it as 243 control objectives in 18 domains",
+    "(AICM)**: 243 control objectives in 18 domains",
+    "AICM: 243 control objectives, 18 domains"
+   ]
+  },
+  {
+   "claim": "MIT repository",
+   "source": "mit",
+   "quote": "AI Risk Repository",
+   "in": [
+    "MIT AI Risk Repository"
+   ]
+  },
+  {
+   "claim": "Article 15",
+   "source": "aiact",
+   "section": "Article 15",
+   "quote": "an appropriate level of accuracy, robustness, and cybersecurity",
+   "in": [
+    "an appropriate level of **accuracy, robustness and cybersecurity**"
+   ]
+  },
+  {
+   "claim": "Article 15 attacks",
+   "source": "aiact",
+   "section": "Article 15",
+   "quote": "data poisoning",
+   "in": [
+    "data poisoning, model poisoning and adversarial examples"
+   ]
+  },
+  {
+   "claim": "ISO 42001",
+   "source": "iso42001",
+   "quote": "management system",
+   "in": [
+    "ISO/IEC 42001"
+   ]
+  },
+  {
+   "claim": "ISO 23894",
+   "source": "iso23894",
+   "quote": "Guidance on risk management",
+   "in": [
+    "Guidance on **AI risk** management"
+   ]
+  },
+  {
+   "claim": "ISO 5338",
+   "source": "iso5338",
+   "quote": "AI system life cycle processes",
+   "in": [
+    "AI system **life cycle** processes"
+   ]
+  },
+  {
+   "claim": "ISO 27005",
+   "source": "iso27005",
+   "quote": "Guidance on managing information security risks",
+   "in": [
+    "**Information security risk** management"
+   ]
+  },
+  {
+   "claim": "SecAI+ questions",
+   "source": "secai",
+   "quote": "Maximum of 60",
+   "in": [
+    "exam secai: 60 questions, 60 minutes"
+   ]
+  },
+  {
+   "claim": "SecAI+ time",
+   "source": "secai",
+   "quote": "60 minutes",
+   "in": [
+    "exam secai: 60 questions, 60 minutes"
+   ]
+  },
+  {
+   "claim": "SecAI+ pass mark",
+   "source": "secai",
+   "quote": "600 (on a scale of 100–900)",
+   "in": [
+    "600 on a scale of 100-900"
+   ]
+  },
+  {
+   "claim": "SecAI+ version",
+   "source": "secai",
+   "quote": "Exam Objectives Document Version 4.0",
+   "in": [
+    "exam objectives, version 4.0"
+   ]
+  },
+  {
+   "claim": "SecAI+ weight 1.0",
+   "source": "secai",
+   "quote": "1.0 Basic AI Concepts Related to Cybersecurity 17%",
+   "in": [
+    "1.0 Basic AI concepts: 17%"
+   ]
+  },
+  {
+   "claim": "SecAI+ weight 2.0",
+   "source": "secai",
+   "quote": "2.0 Securing AI Systems 40%",
+   "in": [
+    "2.0 Securing AI systems: 40%"
+   ]
+  },
+  {
+   "claim": "SecAI+ weight 3.0",
+   "source": "secai",
+   "quote": "3.0 AI-assisted Security 24%",
+   "in": [
+    "3.0 AI-assisted security: 24%"
+   ]
+  },
+  {
+   "claim": "SecAI+ weight 4.0",
+   "source": "secai",
+   "quote": "4.0 AI Governance, Risk, and Compliance 19%",
+   "in": [
+    "4.0 AI governance, risk, compliance: 19%"
+   ]
+  },
+  {
+   "claim": "AISP pass mark",
+   "source": "aisp",
+   "quote": "65% (26/40 questions)",
+   "in": [
+    "EXIN's pass mark is 65% (26 of 40)"
+   ]
+  },
+  {
+   "claim": "AISP time",
+   "source": "aisp",
+   "quote": "Exam duration: 90 minutes",
+   "in": [
+    "exam aisp: 40 questions, 90 minutes"
+   ]
+  },
+  {
+   "claim": "AISP weight 1.",
+   "source": "aisp",
+   "quote": "1. AI security in the organization 15%",
+   "in": [
+    "1. AI security in the organization: 15%"
+   ]
+  },
+  {
+   "claim": "AISP weight 2.",
+   "source": "aisp",
+   "quote": "2. AI security threats 37.5%",
+   "in": [
+    "2. AI security threats: 37.5%"
+   ]
+  },
+  {
+   "claim": "AISP weight 3.",
+   "source": "aisp",
+   "quote": "3. AI security controls 27.5%",
+   "in": [
+    "3. AI security controls: 27.5%"
+   ]
+  },
+  {
+   "claim": "AISP weight 4.",
+   "source": "aisp",
+   "quote": "4. AI security testing 7.5%",
+   "in": [
+    "4. AI security testing: 7.5%"
+   ]
+  },
+  {
+   "claim": "AISP weight 5.",
+   "source": "aisp",
+   "quote": "5. Privacy and compliance in AI security 12.5%",
+   "in": [
+    "5. Privacy and compliance: 12.5%"
+   ]
+  },
+  {
+   "claim": "TAISE questions",
+   "source": "taise",
+   "quote": "60 multiple-choice questions (6 per module)",
+   "in": [
+    "exam taise: 60 questions, 120 minutes"
+   ]
+  },
+  {
+   "claim": "TAISE time",
+   "source": "taise",
+   "quote": "120 minute time limit",
+   "in": [
+    "exam taise: 60 questions, 120 minutes"
+   ]
+  },
+  {
+   "claim": "TAISE pass mark",
+   "source": "taise",
+   "quote": "80% passing score required",
+   "in": [
+    "CSA's passing score is 80%"
+   ]
+  },
+  {
+   "claim": "AAISM length",
+   "source": "aaism",
+   "quote": "2.5 hours (150 minutes); 90 multiple-choice questions",
+   "in": [
+    "exam aaism: 90 questions, 150 minutes"
+   ]
+  },
+  {
+   "claim": "AAISM pass mark",
+   "source": "aaism",
+   "quote": "must receive a score of 450 or higher",
+   "in": [
+    "a scaled score of 450"
+   ]
+  },
+  {
+   "claim": "AAISM scale",
+   "source": "aaism",
+   "quote": "common scale from 200 to 800",
+   "in": [
+    "the scale runs from 200 to 800"
+   ]
+  },
+  {
+   "claim": "AAISM weight",
+   "source": "aaism-outline",
+   "quote": "31% DOMAIN 1 – AI GOVERNANCE AND PROGRAM MANAGEMENT",
+   "in": [
+    "1. AI governance and program management: 31%"
+   ]
+  },
+  {
+   "claim": "AAISM weight",
+   "source": "aaism-outline",
+   "quote": "31% DOMAIN 2 – AI RISK MANAGEMENT",
+   "in": [
+    "2. AI risk management: 31%"
+   ]
+  },
+  {
+   "claim": "AAISM weight",
+   "source": "aaism-outline",
+   "quote": "38% DOMAIN 3 – AI TECHNOLOGIES AND CONTROLS",
+   "in": [
+    "3. AI technologies and controls: 38%"
+   ]
+  },
+  {
+   "claim": "AAISM outline change",
+   "source": "aaism-outline",
+   "quote": "will be updated effective 18 May 2027",
+   "in": [
+    "new outline takes effect on 18 May 2027"
+   ]
+  }
+ ]
+}

@@ -7,6 +7,7 @@ explanations, spaced repetition of missed questions, cheat sheets and timed mock
 index.html              course picker
 hub.css                 shared style of the hub pages
 ai-act/index.html       EU AI Act: comparison of the certifications, links to the mock exams
+ai-security/            AI security, with the same structure
 ai-act/trainer/         the course:
   course.json           topics, exams, cheat sheets, questions                     (source)
   lessons/              index.json + one Markdown file per lesson                  (source)
@@ -18,8 +19,9 @@ tools/                  build, fact check and smoke test scripts, app template
 
 ## One question bank, several exams
 
-The AI Act course prepares for EXIN AICP, PECB EU AI Governance Professional, IAPP AIGP and A4Q AI Compliance. They
-share lessons and questions. `exams` in `course.json` gives each one its length, time, pass mark and domains:
+The AI Act course prepares for EXIN AICP, PECB EU AI Governance Professional, IAPP AIGP and A4Q AI Compliance. The AI
+security course prepares for CompTIA SecAI+, EXIN AI Security Professional, CSA TAISE and ISACA AAISM. The exams of a
+course share its lessons and questions. `exams` in `course.json` gives each one its length, time, pass mark and domains:
 
 ```json
 {"id": "exin", "name": "EXIN AICP", "questions": 40, "minutes": 90, "pass_official": 65, "pass_target": 75,
@@ -27,7 +29,8 @@ share lessons and questions. `exams` in `course.json` gives each one its length,
 ```
 
 A topic may appear only once per exam. Topics in no group are left out of that mock and hidden from sprints when the
-learner picks that exam under "Preparing for".
+learner picks that exam under "Preparing for". If the pass mark isn't a percentage, leave `pass_official` empty and
+describe it in `pass_text`.
 
 ## Run locally
 
@@ -50,11 +53,14 @@ The fact check needs `pdftotext` (poppler) for sources that are PDFs.
 Don't reword a question casually: its identity is a hash of its text, and rewording resets learners' progress on it.
 Options and explanations can be changed freely. Never change `storage_key`.
 
-## Versions of the law
+## Versions of laws and lists
 
 The course teaches the AI Act as amended by Regulation (EU) 2026/1744 and marks changes with "Changed in 2026",
 because exams may still follow the original text. When the law changes again: update the source in `facts.json`, run the
 check with `--fetch`, and fix every fact that is reported.
+
+The AI security course teaches the 2026 edition of the OWASP Top 10 for LLM Applications and shows the 2025 numbers next
+to it. ISACA's new AAISM outline takes effect on 18 May 2027: update the `aaism` exam then.
 
 ## Add a course
 

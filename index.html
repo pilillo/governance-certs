@@ -21,7 +21,8 @@
 <script>
 // Add a course: one entry here, plus a folder with its own index.html. key = storage_key in the trainer's course.json.
 const COURSES = [
-  {path: "ai-act/", code: "AI Act", name: "EU AI Act and AI governance", exams: ["EXIN AICP", "PECB EU AI Governance Professional", "IAPP AIGP", "A4Q AI Compliance"], key: "governance-ai-act-v1"}
+  {path: "ai-act/", code: "AI Act", name: "EU AI Act and AI governance", exams: ["EXIN AICP", "PECB EU AI Governance Professional", "IAPP AIGP", "A4Q AI Compliance"], key: "governance-ai-act-v1"},
+  {path: "ai-security/", code: "AI Security", name: "Protecting AI systems", exams: ["CompTIA SecAI+", "EXIN AI Security Professional", "CSA TAISE", "ISACA AAISM"], key: "governance-ai-security-v1"}
 ];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const answered = key => { try { const st = JSON.parse(localStorage.getItem(key)); return st && st.s ? Object.keys(st.s).length : 0; } catch (e) { return 0; } };

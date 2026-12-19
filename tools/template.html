@@ -288,7 +288,7 @@ function examList(){
   $("card").innerHTML=`<div class="qmeta"><span>Mock exams</span><span>${EXAMS.length} certifications</span></div>
   <p class="qtext">Which exam are you preparing for?</p>
   <p>Every mock uses the same question bank, cut to that exam's length, time and domain weights.</p>
-  <div class="xrows">${EXAMS.map(e=>`<div class="xpick"><div><b>${esc(e.name)}</b><br><span class="hint">${esc(e.full||"")}${e.full?" · ":""}${e.questions} questions · ${e.minutes} min · ${e.pass_official?"pass mark "+e.pass_official+"%":"pass mark not stated in its guides"}</span></div><a class="btn${st.goal===e.id?" go":""}" href="#exam-${esc(e.id)}">Choose</a></div>`).join("")}</div>`;
+  <div class="xrows">${EXAMS.map(e=>`<div class="xpick"><div><b>${esc(e.name)}</b><br><span class="hint">${esc(e.full||"")}${e.full?" · ":""}${e.questions} questions · ${e.minutes} min · ${e.pass_text?esc(e.pass_text):e.pass_official?"pass mark "+e.pass_official+"%":"pass mark not stated in its guides"}</span></div><a class="btn${st.goal===e.id?" go":""}" href="#exam-${esc(e.id)}">Choose</a></div>`).join("")}</div>`;
 }
 function startExam(){
   const qs=[],qn=quota(EX);EX.groups.forEach((g,i)=>{qs.push(...shuffle(Q.filter(q=>g.topics.includes(q.t))).slice(0,qn[i]))});

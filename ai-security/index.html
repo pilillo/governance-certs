@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI security · Governance Certs</title>
+<meta name="description" content="Compare the main AI security certifications (CompTIA SecAI+, EXIN AISP, CSA TAISE, ISACA AAISM) and prepare for all of them with one course.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../hub.css">
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <a class="crumb" href="../">← All courses</a>
+  <h1>AI security <span class="sub">One course, four certifications</span></h1>
+  <p class="lead">How AI systems are attacked, and how to protect them: prompt injection, poisoning, agents, guardrails, data, cloud, testing and governance. The exams overlap, so you study once. Each certification has its own mock exam with the real length, time and published topic weights.</p>
+  <p><a class="btn" href="trainer/">Open the trainer</a> <span class="meta" id="prog"></span></p>
+</div></header>
+<main class="band"><div class="wrap">
+  <h2>Go straight to a mock exam</h2>
+  <div class="grid" id="exams"></div>
+
+  <h2>Which certification suits you?</h2>
+  <div class="scroll"><table>
+    <thead><tr><th></th><th>CompTIA SecAI+</th><th>EXIN AI Security Professional</th><th>CSA TAISE</th><th>ISACA AAISM</th></tr></thead>
+    <tbody>
+      <tr><th>Focus</th><td>Hands-on: protect AI, and use AI in security work</td><td>Threats and controls of the OWASP AI Exchange</td><td>AI safety and security with a view to the cloud</td><td>Managing AI security: governance, risk, controls</td></tr>
+      <tr><th>Questions</th><td>Up to 60, some performance-based</td><td>40</td><td>60 (six per module)</td><td>90</td></tr>
+      <tr><th>Time</th><td>60 minutes</td><td>90 minutes</td><td>2 hours</td><td>2.5 hours</td></tr>
+      <tr><th>Pass mark</th><td>600 on a scale of 100–900</td><td>65%</td><td>80%</td><td>450 on a scale of 200–800</td></tr>
+      <tr><th>Requirements</th><td>None. 3–4 years in IT and 2+ in hands-on security recommended</td><td>None. Training highly recommended</td><td>None, but only sold <b>with CSA's training</b></td><td><b>An active CISM or CISSP</b></td></tr>
+      <tr><th>Good for</th><td>Security analysts and engineers</td><td>Architects, developers and security advisers</td><td>Cloud and AI architects, also as a first step</td><td>Security managers who already hold CISM or CISSP</td></tr>
+      <tr><th>Source</th><td><a href="https://www.comptia.org/en-us/certifications/secai/">comptia.org</a></td><td><a href="https://aisp.exin.com/">exin.com</a></td><td><a href="https://cloudsecurityalliance.org/taise/">cloudsecurityalliance.org</a></td><td><a href="https://www.isaca.org/credentialing/aaism">isaca.org</a></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Details were checked in December 2026. Certifiers change formats and prices, so look at their page before you book. "Good for" is our own assessment.</p>
+
+  <h2>Good to know before you start</h2>
+  <p class="note"><b>SecAI+ has hands-on tasks.</b> The questions with logs and configurations prepare you for the thinking, but also practise with real tools.</p>
+  <p class="note"><b>AAISM changes on 18 May 2027.</b> ISACA's new exam outline applies from then on. This course follows the one in force before that.</p>
+  <p class="note"><b>The OWASP lists have editions.</b> The LLM Top 10 of 2026 has a new order, so LLM06 means something different than in 2025. The course teaches the 2026 edition and shows the 2025 numbers next to it, because an exam may still use them.</p>
+  <p class="note"><b>The law</b> is covered only briefly here. For that, see the <a href="../ai-act/">EU AI Act course</a>.</p>
+</div></main>
+<footer class="band"><div class="wrap">All questions are original. Not affiliated with CompTIA, EXIN, CSA, ISACA, OWASP or MITRE. Test only systems you have permission to test. Progress is saved in this browser only.</div></footer>
+<script>
+const EXAMS = [
+  {id: "secai", code: "SecAI+", name: "CompTIA SecAI+ CY0-001", meta: "60 questions · 60 min"},
+  {id: "aisp", code: "AISP", name: "EXIN AI Security Professional", meta: "40 questions · 90 min"},
+  {id: "taise", code: "TAISE", name: "CSA Trusted AI Safety Expert", meta: "60 questions · 2 hours"},
+  {id: "aaism", code: "AAISM", name: "ISACA Advanced in AI Security Management", meta: "90 questions · 2.5 hours"}
+];
+document.getElementById("exams").innerHTML = EXAMS.map(e => `<a class="card" href="trainer/#exam-${e.id}"><div class="code">${e.code}</div><div class="name">${e.name}</div><div class="meta">${e.meta}</div></a>`).join("");
+try {
+  const st = JSON.parse(localStorage.getItem("governance-ai-security-v1"));
+  if (st && st.s && Object.keys(st.s).length) document.getElementById("prog").textContent = `${Object.keys(st.s).length} questions answered, ${Object.keys(st.read || {}).length} lessons read`;
+} catch (e) {}
+</script>
+</body>
+</html>

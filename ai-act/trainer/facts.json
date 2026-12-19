@@ -1,0 +1,1369 @@
+{
+ "sources": {
+  "aiact": "https://publications.europa.eu/resource/celex/02024R1689-20260727",
+  "original": "https://publications.europa.eu/resource/celex/32024R1689",
+  "omnibus": "https://publications.europa.eu/resource/celex/32026R1744",
+  "gdpr": "https://publications.europa.eu/resource/celex/32016R0679",
+  "pld": "https://publications.europa.eu/resource/celex/32024L2853",
+  "dsm": "https://publications.europa.eu/resource/celex/32019L0790",
+  "en18286": "https://publications.europa.eu/resource/celex/32026D2274",
+  "nist-core": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+  "nist-trust": "https://airc.nist.gov/airmf-resources/airmf/3-sec-characteristics/",
+  "nist-gai": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+  "oecd": "https://oecd.ai/en/ai-principles",
+  "hleg": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai",
+  "gpai-code": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+  "jtc21": "https://www.cencenelec.eu/areas-of-work/cen-cenelec-topics/artificial-intelligence/",
+  "iso42001": "https://webstore.iec.ch/en/publication/90574",
+  "iso23894": "https://webstore.iec.ch/en/publication/82914",
+  "iso22989": "https://www.evs.ee/en/iso-iec-22989-2022",
+  "iso42005": "https://www.evs.ee/en/iso-iec-42005-2025",
+  "iso24368": "https://www.evs.ee/en/iso-iec-tr-24368-2022",
+  "tr18115": "https://www.evs.ee/en/cen-clc-tr-18115-2024",
+  "us-uges": "https://www.law.cornell.edu/cfr/text/29/1607.4",
+  "us-regb": "https://www.law.cornell.edu/cfr/text/12/1002.9",
+  "us-ftc": "https://www.law.cornell.edu/uscode/text/15/45",
+  "exin": "https://dam.exin.com/api/&request=asset.permadownload&acces=view&id=7869&type=original&token=244b1bb20a97ac5208e670eceb707420f7e95a0537ddd87a206816c3b2155184",
+  "pecb": "https://pecb.com/pdf/candidate-handbooks/pecb-candidate-handbook-eu-ai-gp.pdf",
+  "pecb-brochure": "https://pecb.com/pdf/brochures/EU_AI_Governance_Brochure-EN-4p.pdf",
+  "aigp": "https://assets.contentstack.io/v3/assets/bltd4dd5b2d705252bc/blt0d33152fd20bc134/AIGP_Cert%20BOK.pdf",
+  "a4q": "https://isqi.org/A4Q-AI-Compliance-EU-AI-Act/AI-C"
+ },
+ "facts": [
+  {
+   "claim": "Purpose",
+   "source": "aiact",
+   "section": "Article 1",
+   "quote": "promote the uptake of human-centric and trustworthy artificial intelligence",
+   "in": [
+    "promote the uptake of human-centric and trustworthy AI"
+   ]
+  },
+  {
+   "claim": "Output used in the Union",
+   "source": "aiact",
+   "section": "Article 2",
+   "quote": "where the output produced by the AI system is used in the Union",
+   "in": [
+    "where the output produced by the AI system is used in the Union"
+   ]
+  },
+  {
+   "claim": "Military exclusion",
+   "source": "aiact",
+   "section": "Article 2",
+   "quote": "exclusively for military, defence or national security purposes",
+   "in": [
+    "Systems used exclusively for military, defence or national security purposes are excluded"
+   ]
+  },
+  {
+   "claim": "Research exclusion",
+   "source": "aiact",
+   "section": "Article 2",
+   "quote": "for the sole purpose of scientific research and development",
+   "in": [
+    "for the sole purpose of scientific research and development is excluded"
+   ]
+  },
+  {
+   "claim": "Personal use",
+   "source": "aiact",
+   "section": "Article 2",
+   "quote": "deployers who are natural persons using AI systems in the course of a purely personal non-professional activity",
+   "in": [
+    "purely personal non-professional activity"
+   ]
+  },
+  {
+   "claim": "Open-source exclusion and its limits",
+   "source": "aiact",
+   "section": "Article 2",
+   "quote": "free and open-source licences, unless they are placed on the market or put into service as high-risk AI systems or as an AI system that falls under Article 5 or 50",
+   "in": [
+    "those falling under Article 5 (prohibitions) or Article 50 (transparency)"
+   ]
+  },
+  {
+   "claim": "Real-world testing isn't excluded",
+   "source": "aiact",
+   "section": "Article 2",
+   "quote": "Testing in real world conditions shall not be covered by that exclusion",
+   "in": [
+    "testing in real-world conditions is expressly not covered by that exclusion"
+   ]
+  },
+  {
+   "claim": "Consumer law unaffected",
+   "source": "aiact",
+   "section": "Article 2",
+   "quote": "without prejudice to the rules laid down by other Union legal acts related to consumer protection and product safety",
+   "in": [
+    "without prejudice to other Union rules on consumer protection and product safety"
+   ]
+  },
+  {
+   "claim": "Definition of AI system",
+   "source": "aiact",
+   "section": "Article 3",
+   "quote": "infers, from the input it receives, how to generate outputs",
+   "in": [
+    "infers, from the input it receives, how to generate outputs"
+   ]
+  },
+  {
+   "claim": "Importer",
+   "source": "aiact",
+   "section": "Article 3",
+   "quote": "bears the name or trademark of a natural or legal person established in a third country",
+   "in": [
+    "bearing the name or trademark of someone established in a third country"
+   ]
+  },
+  {
+   "claim": "Placing on the market",
+   "source": "aiact",
+   "section": "Article 3",
+   "quote": "'placing on the market' means the first making available",
+   "in": [
+    "Placing on the market is the first making available"
+   ]
+  },
+  {
+   "claim": "Operator",
+   "source": "aiact",
+   "section": "Article 3",
+   "quote": "'operator' means a provider, product manufacturer, deployer, authorised representative, importer or distributor",
+   "in": [
+    "Operator means provider, product manufacturer, deployer, authorised representative, importer or distributor"
+   ]
+  },
+  {
+   "claim": "Risk definition",
+   "source": "aiact",
+   "section": "Article 3",
+   "quote": "the combination of the probability of an occurrence of harm and the severity of that harm",
+   "in": [
+    "the combination of the probability of an occurrence of harm and the severity of that harm"
+   ]
+  },
+  {
+   "claim": "Literacy duty, 2026 text",
+   "source": "aiact",
+   "section": "Article 4",
+   "quote": "take measures to support the development of AI literacy of their staff",
+   "in": [
+    "take measures to support the development of AI literacy of their staff"
+   ]
+  },
+  {
+   "claim": "No guaranteed level",
+   "source": "aiact",
+   "section": "Article 4",
+   "quote": "does not require providers or deployers to guarantee any specific level",
+   "in": [
+    "doesn't require them to guarantee a specific level for any individual"
+   ]
+  },
+  {
+   "claim": "Literacy duty, original text",
+   "source": "original",
+   "section": "Article 4",
+   "quote": "to their best extent, a sufficient level of AI literacy",
+   "in": [
+    "the original text asked for a 'sufficient level' to the best extent"
+   ]
+  },
+  {
+   "claim": "Bias correction data",
+   "source": "aiact",
+   "section": "Article 4a",
+   "quote": "To the extent strictly necessary to ensure bias detection and correction",
+   "in": [
+    "Article 4a (which replaced Article 10(5) in 2026) allows it exceptionally if strictly necessary"
+   ]
+  },
+  {
+   "claim": "Social scoring, unrelated contexts",
+   "source": "aiact",
+   "section": "Article 5",
+   "quote": "in social contexts that are unrelated to the contexts in which the data was originally generated or collected",
+   "in": [
+    "treating them worse in a context unrelated to where the data came from"
+   ]
+  },
+  {
+   "claim": "Crime prediction",
+   "source": "aiact",
+   "section": "Article 5",
+   "quote": "based solely on the profiling of a natural person or on assessing their personality traits",
+   "in": [
+    "based solely on profiling or personality traits are prohibited"
+   ]
+  },
+  {
+   "claim": "Face scraping",
+   "source": "aiact",
+   "section": "Article 5",
+   "quote": "untargeted scraping of facial images from the internet or CCTV footage",
+   "in": [
+    "untargeted scraping of facial images from the internet or CCTV footage is prohibited"
+   ]
+  },
+  {
+   "claim": "Emotion inference",
+   "source": "aiact",
+   "section": "Article 5",
+   "quote": "in the areas of workplace and education institutions, except where the use of the AI system is intended to be put in place or into the market for medical or safety reasons",
+   "in": [
+    "Inferring emotions in the workplace and in education is prohibited, except for medical or safety reasons"
+   ]
+  },
+  {
+   "claim": "Offence threshold",
+   "source": "aiact",
+   "section": "Article 5",
+   "quote": "for a maximum period of at least four years",
+   "in": [
+    "for a maximum period of at least four years"
+   ]
+  },
+  {
+   "claim": "Urgent authorisation within 24 hours",
+   "source": "aiact",
+   "section": "Article 5",
+   "quote": "at the latest within 24 hours",
+   "in": [
+    "in urgent cases the request may follow within 24 hours"
+   ]
+  },
+  {
+   "claim": "New ban on intimate material",
+   "source": "aiact",
+   "section": "Article 5",
+   "quote": "identifiable natural person's intimate parts",
+   "in": [
+    "intimate or sexually explicit material of an identifiable person without consent"
+   ]
+  },
+  {
+   "claim": "Foreseeable outcome",
+   "source": "aiact",
+   "section": "Article 5",
+   "quote": "reasonably foreseeable and reproducible outcome",
+   "in": [
+    "reasonably foreseeable and reproducible outcome"
+   ]
+  },
+  {
+   "claim": "New bans apply from 2 December 2026",
+   "source": "aiact",
+   "section": "Article 113",
+   "quote": "which shall apply from 2 December 2026",
+   "in": [
+    "These bans apply from 2 December 2026"
+   ]
+  },
+  {
+   "claim": "Two conditions",
+   "source": "aiact",
+   "section": "Article 6",
+   "quote": "is required to undergo a third-party conformity assessment",
+   "in": [
+    "regulated products with third-party conformity assessment"
+   ]
+  },
+  {
+   "claim": "Profiling always high-risk",
+   "source": "aiact",
+   "section": "Article 6",
+   "quote": "shall always be considered to be high-risk where the AI system performs profiling of natural persons",
+   "in": [
+    "that performs profiling of natural persons shall always be considered high-risk"
+   ]
+  },
+  {
+   "claim": "Narrow procedural task",
+   "source": "aiact",
+   "section": "Article 6",
+   "quote": "intended to perform a narrow procedural task",
+   "in": [
+    "A narrow procedural task can fall under the exemption"
+   ]
+  },
+  {
+   "claim": "Provider documents",
+   "source": "aiact",
+   "section": "Article 6",
+   "quote": "shall document its assessment before that system is placed on the market",
+   "in": [
+    "The provider must document the assessment before placing the system on the market"
+   ]
+  },
+  {
+   "claim": "Non-safety aspects",
+   "source": "aiact",
+   "section": "Article 6",
+   "quote": "user assistance, performance optimisation, service efficiency, automation or convenience or quality control shall not qualify as safety components",
+   "in": [
+    "performance optimisation, convenience or quality control doesn't qualify as a safety component"
+   ]
+  },
+  {
+   "claim": "Commission amends Annex III",
+   "source": "aiact",
+   "section": "Article 7",
+   "quote": "empowered to adopt delegated acts",
+   "in": [
+    "Article 7 empowers the Commission to add, modify or remove Annex III use cases by delegated acts"
+   ]
+  },
+  {
+   "claim": "Fraud detection exception",
+   "source": "aiact",
+   "section": "ANNEX III",
+   "quote": "with the exception of AI systems used for the purpose of detecting financial fraud",
+   "in": [
+    "explicit exception for detecting financial fraud"
+   ]
+  },
+  {
+   "claim": "Life and health insurance",
+   "source": "aiact",
+   "section": "ANNEX III",
+   "quote": "risk assessment and pricing in relation to natural persons in the case of life and health insurance",
+   "in": [
+    "risk assessment and pricing in life and health insurance"
+   ]
+  },
+  {
+   "claim": "Triage",
+   "source": "aiact",
+   "section": "ANNEX III",
+   "quote": "emergency healthcare patient triage systems",
+   "in": [
+    "emergency healthcare patient triage systems"
+   ]
+  },
+  {
+   "claim": "Test monitoring",
+   "source": "aiact",
+   "section": "ANNEX III",
+   "quote": "monitoring and detecting prohibited behaviour of students during tests",
+   "in": [
+    "monitoring and detecting prohibited behaviour of students during tests"
+   ]
+  },
+  {
+   "claim": "Campaign logistics",
+   "source": "aiact",
+   "section": "ANNEX III",
+   "quote": "organise, optimise or structure political campaigns from an administrative or logistical point of view",
+   "in": [
+    "from an administrative or logistical point of view are excluded"
+   ]
+  },
+  {
+   "claim": "Task allocation",
+   "source": "aiact",
+   "section": "ANNEX III",
+   "quote": "allocate tasks based on individual behaviour or personal traits",
+   "in": [
+    "allocate tasks based on individual behaviour or personal traits"
+   ]
+  },
+  {
+   "claim": "Critical infrastructure",
+   "source": "aiact",
+   "section": "ANNEX III",
+   "quote": "critical digital infrastructure, road traffic, or in the supply of water, gas, heating or electricity",
+   "in": [
+    "critical digital infrastructure, road traffic and the supply of water, gas, heating or electricity"
+   ]
+  },
+  {
+   "claim": "Risk management lifecycle",
+   "source": "aiact",
+   "section": "Article 9",
+   "quote": "continuous iterative process planned and run throughout the entire lifecycle",
+   "in": [
+    "a continuous iterative process throughout the entire lifecycle"
+   ]
+  },
+  {
+   "claim": "Testing thresholds",
+   "source": "aiact",
+   "section": "Article 9",
+   "quote": "prior defined metrics and probabilistic thresholds",
+   "in": [
+    "prior defined metrics and probabilistic thresholds"
+   ]
+  },
+  {
+   "claim": "Data quality",
+   "source": "aiact",
+   "section": "Article 10",
+   "quote": "relevant, sufficiently representative, and to the best extent possible, free of errors and complete in view of the intended purpose",
+   "in": [
+    "to the best extent possible, free of errors and complete in view of the intended purpose"
+   ]
+  },
+  {
+   "claim": "Setting",
+   "source": "aiact",
+   "section": "Article 10",
+   "quote": "geographical, contextual, behavioural or functional setting",
+   "in": [
+    "geographical, contextual, behavioural or functional setting"
+   ]
+  },
+  {
+   "claim": "Documentation before launch",
+   "source": "aiact",
+   "section": "Article 11",
+   "quote": "shall be drawn up before that system is placed on the market",
+   "in": [
+    "Article 11 requires the documentation before the system is placed on the market"
+   ]
+  },
+  {
+   "claim": "Logs",
+   "source": "aiact",
+   "section": "Article 12",
+   "quote": "automatic recording of events (logs) over the lifetime of the system",
+   "in": [
+    "automatic recording of events over the lifetime of the system"
+   ]
+  },
+  {
+   "claim": "Instructions",
+   "source": "aiact",
+   "section": "Article 13",
+   "quote": "concise, complete, correct and clear information that is relevant, accessible and comprehensible to deployers",
+   "in": [
+    "concise, complete, correct, clear and comprehensible to deployers"
+   ]
+  },
+  {
+   "claim": "Automation bias",
+   "source": "aiact",
+   "section": "Article 14",
+   "quote": "(automation bias)",
+   "in": [
+    "which it calls automation bias"
+   ]
+  },
+  {
+   "claim": "Two persons",
+   "source": "aiact",
+   "section": "Article 14",
+   "quote": "separately verified and confirmed by at least two natural persons",
+   "in": [
+    "at least two natural persons with the necessary competence, training and authority"
+   ]
+  },
+  {
+   "claim": "Accuracy declared",
+   "source": "aiact",
+   "section": "Article 15",
+   "quote": "shall be declared in the accompanying instructions of use",
+   "in": [
+    "to be declared in the accompanying instructions of use"
+   ]
+  },
+  {
+   "claim": "Feedback loops",
+   "source": "aiact",
+   "section": "Article 15",
+   "quote": "possibly biased outputs influencing input for future operations (feedback loops)",
+   "in": [
+    "biased outputs influencing input for future operations, known as feedback loops"
+   ]
+  },
+  {
+   "claim": "Accountability framework",
+   "source": "aiact",
+   "section": "Article 17",
+   "quote": "an accountability framework setting out the responsibilities",
+   "in": [
+    "serious incident reporting and an accountability framework"
+   ]
+  },
+  {
+   "claim": "Proportionate QMS",
+   "source": "aiact",
+   "section": "Article 17",
+   "quote": "proportionate to the size of the provider's organisation",
+   "in": [
+    "Implementation is proportionate to the size of the provider's organisation"
+   ]
+  },
+  {
+   "claim": "Documentation 10 years",
+   "source": "aiact",
+   "section": "Article 18",
+   "quote": "for a period ending 10 years after",
+   "in": [
+    "Documentation is kept for 10 years after the system was placed on the market"
+   ]
+  },
+  {
+   "claim": "Logs six months",
+   "source": "aiact",
+   "section": "Article 26",
+   "quote": "of at least six months",
+   "in": [
+    "for a period appropriate to the intended purpose, of at least six months"
+   ]
+  },
+  {
+   "claim": "Authorised representative",
+   "source": "aiact",
+   "section": "Article 22",
+   "quote": "by written mandate, appoint an authorised representative which is established in the Union",
+   "in": [
+    "must appoint, by written mandate, an authorised representative established in the Union"
+   ]
+  },
+  {
+   "claim": "Importer checks",
+   "source": "aiact",
+   "section": "Article 23",
+   "quote": "the provider has appointed an authorised representative",
+   "in": [
+    "and the appointment of an authorised representative"
+   ]
+  },
+  {
+   "claim": "Own name",
+   "source": "aiact",
+   "section": "Article 25",
+   "quote": "put their name or trademark on a high-risk AI system already placed on the market",
+   "in": [
+    "Anyone who puts their name or trademark on a high-risk system already on the market"
+   ]
+  },
+  {
+   "claim": "Modified purpose",
+   "source": "aiact",
+   "section": "Article 25",
+   "quote": "modify the intended purpose of an AI system, including a general-purpose AI system",
+   "in": [
+    "This explicitly includes general-purpose AI systems"
+   ]
+  },
+  {
+   "claim": "Ruled out high-risk use",
+   "source": "aiact",
+   "section": "Article 25",
+   "quote": "clearly specified that its AI system is not to be changed into a high-risk AI system",
+   "in": [
+    "clearly specified that its system is not to be changed into a high-risk system"
+   ]
+  },
+  {
+   "claim": "Suspend use",
+   "source": "aiact",
+   "section": "Article 26",
+   "quote": "shall suspend the use of that system",
+   "in": [
+    "and suspends the use"
+   ]
+  },
+  {
+   "claim": "Inform workers",
+   "source": "aiact",
+   "section": "Article 26",
+   "quote": "shall inform workers' representatives and the affected workers",
+   "in": [
+    "inform workers' representatives and the affected workers"
+   ]
+  },
+  {
+   "claim": "Unregistered system",
+   "source": "aiact",
+   "section": "Article 26",
+   "quote": "they shall not use that system and shall inform the provider or the distributor",
+   "in": [
+    "they must not use it and must inform the provider or the distributor"
+   ]
+  },
+  {
+   "claim": "48 hours for post-remote",
+   "source": "aiact",
+   "section": "Article 26",
+   "quote": "no later than 48 hours",
+   "in": [
+    "The 48 hours belong to post-remote (after the event) identification under Article 26"
+   ]
+  },
+  {
+   "claim": "Internal control",
+   "source": "aiact",
+   "section": "Article 43",
+   "quote": "points 2 to 8 of Annex III, providers shall follow the conformity assessment procedure based on internal control",
+   "in": [
+    "Points 2 to 8 of Annex III follow internal control (Annex VI)"
+   ]
+  },
+  {
+   "claim": "New assessment",
+   "source": "aiact",
+   "section": "Article 43",
+   "quote": "shall undergo a new conformity assessment procedure in the event of a substantial modification",
+   "in": [
+    "A substantial modification requires a new conformity assessment"
+   ]
+  },
+  {
+   "claim": "National registration",
+   "source": "aiact",
+   "section": "Article 49",
+   "quote": "High-risk AI systems referred to in point 2 of Annex III shall be registered at national level",
+   "in": [
+    "except critical infrastructure, which is registered at national level"
+   ]
+  },
+  {
+   "claim": "FRIA scope",
+   "source": "aiact",
+   "section": "Article 27",
+   "quote": "bodies governed by public law, or are private entities providing public services, and deployers of high-risk AI systems referred to in points 5 (b) and (c) of Annex III",
+   "in": [
+    "public bodies and private entities providing public services"
+   ]
+  },
+  {
+   "claim": "FRIA notification",
+   "source": "aiact",
+   "section": "Article 27",
+   "quote": "shall notify the market surveillance authority of its results",
+   "in": [
+    "The deployer notifies the market surveillance authority of the results"
+   ]
+  },
+  {
+   "claim": "FRIA and DPIA",
+   "source": "aiact",
+   "section": "Article 27",
+   "quote": "include cross-references to the relevant sections of that data protection impact assessment",
+   "in": [
+    "by cross-references or by including its parts"
+   ]
+  },
+  {
+   "claim": "First interaction",
+   "source": "aiact",
+   "section": "Article 50",
+   "quote": "at the latest at the time of the first interaction or exposure",
+   "in": [
+    "at the latest at the time of the first interaction or exposure"
+   ]
+  },
+  {
+   "claim": "Machine-readable",
+   "source": "aiact",
+   "section": "Article 50",
+   "quote": "marked in a machine-readable format and detectable as artificially generated or manipulated",
+   "in": [
+    "marked in a machine-readable format and detectable as artificially generated or manipulated"
+   ]
+  },
+  {
+   "claim": "Editorial responsibility",
+   "source": "aiact",
+   "section": "Article 50",
+   "quote": "holds editorial responsibility for the publication of the content",
+   "in": [
+    "someone holds editorial responsibility for it"
+   ]
+  },
+  {
+   "claim": "Marking for existing systems",
+   "source": "aiact",
+   "section": "Article 111",
+   "quote": "comply with Article 50(2) by 2 December 2026",
+   "in": [
+    "have until 2 December 2026 for the machine-readable marking"
+   ]
+  },
+  {
+   "claim": "Right to explanation",
+   "source": "aiact",
+   "section": "Article 86",
+   "quote": "clear and meaningful explanations of the role of the AI system in the decision-making procedure and the main elements of the decision",
+   "in": [
+    "clear and meaningful explanations of the role of the AI system in the decision-making procedure and the main elements of the decision"
+   ]
+  },
+  {
+   "claim": "10^25",
+   "source": "aiact",
+   "section": "Article 51",
+   "quote": "measured in floating point operations is greater than 10",
+   "in": [
+    "at more than 10^25 floating-point operations"
+   ]
+  },
+  {
+   "claim": "Two weeks",
+   "source": "aiact",
+   "section": "Article 52",
+   "quote": "within two weeks after that requirement is met or it becomes known that it will be met",
+   "in": [
+    "within two weeks after the condition is met or it becomes known that it will be met"
+   ]
+  },
+  {
+   "claim": "Training summary",
+   "source": "aiact",
+   "section": "Article 53",
+   "quote": "sufficiently detailed summary about the content used for training",
+   "in": [
+    "sufficiently detailed summary about the content used for training"
+   ]
+  },
+  {
+   "claim": "Open source and systemic risk",
+   "source": "aiact",
+   "section": "Article 53",
+   "quote": "This exception shall not apply to general-purpose AI models with systemic risks",
+   "in": [
+    "expressly doesn't apply to general-purpose AI models with systemic risk"
+   ]
+  },
+  {
+   "claim": "Adversarial testing",
+   "source": "aiact",
+   "section": "Article 55",
+   "quote": "conducting and documenting adversarial testing",
+   "in": [
+    "state-of-the-art evaluation including adversarial testing"
+   ]
+  },
+  {
+   "claim": "GPAI fines",
+   "source": "aiact",
+   "section": "Article 101",
+   "quote": "fines not exceeding 3 % of their annual total worldwide turnover in the preceding financial year or EUR 15 000 000 ... whichever is higher",
+   "in": [
+    "3% of worldwide annual turnover or EUR 15 million, whichever is higher"
+   ]
+  },
+  {
+   "claim": "Older models",
+   "source": "aiact",
+   "section": "Article 111",
+   "quote": "before 2 August 2025 shall take the necessary steps in order to comply with the obligations laid down in this Regulation by 2 August 2027",
+   "in": [
+    "models already on the market before that date have until 2 August 2027"
+   ]
+  },
+  {
+   "claim": "Three chapters of the code",
+   "source": "gpai-code",
+   "quote": "three separately authored chapters: Transparency, Copyright, and Safety and Security",
+   "in": [
+    "The code has three chapters"
+   ]
+  },
+  {
+   "claim": "Text and data mining reservation",
+   "source": "dsm",
+   "section": "Article 4",
+   "quote": "has not been expressly reserved by their rightholders",
+   "in": [
+    "rightholders haven't expressly reserved their rights"
+   ]
+  },
+  {
+   "claim": "Top tier",
+   "source": "aiact",
+   "section": "Article 99",
+   "quote": "up to EUR 35 000 000 or, if the offender is an undertaking, up to 7 %",
+   "in": [
+    "EUR 35 million or 7% of worldwide annual turnover, whichever is higher"
+   ]
+  },
+  {
+   "claim": "Middle tier",
+   "source": "aiact",
+   "section": "Article 99",
+   "quote": "up to EUR 15 000 000 or, if the offender is an undertaking, up to 3 %",
+   "in": [
+    "middle tier of fines (EUR 15 million or 3%)"
+   ]
+  },
+  {
+   "claim": "Lowest tier",
+   "source": "aiact",
+   "section": "Article 99",
+   "quote": "up to EUR 7 500 000 or, if the offender is an undertaking, up to 1 %",
+   "in": [
+    "EUR 7.5 million or 1% of worldwide turnover"
+   ]
+  },
+  {
+   "claim": "SMEs lower",
+   "source": "aiact",
+   "section": "Article 99",
+   "quote": "In the case of SMEs, including start-ups, each fine referred to in this Article shall be up to the percentages or amount referred to in paragraphs 3, 4 and 5, whichever thereof is lower",
+   "in": [
+    "capped at the percentage or the amount, whichever is lower"
+   ]
+  },
+  {
+   "claim": "SMCs lower",
+   "source": "aiact",
+   "section": "Article 99",
+   "quote": "In the case of SMCs, each fine referred to in paragraphs 4 and 5",
+   "in": [
+    "small mid-caps also get the lower value, except for prohibited practices"
+   ]
+  },
+  {
+   "claim": "15 days",
+   "source": "aiact",
+   "section": "Article 73",
+   "quote": "not later than 15 days after",
+   "in": [
+    "not later than 15 days after becoming aware"
+   ]
+  },
+  {
+   "claim": "10 days",
+   "source": "aiact",
+   "section": "Article 73",
+   "quote": "not later than 10 days after",
+   "in": [
+    "not later than 10 days after becoming aware"
+   ]
+  },
+  {
+   "claim": "2 days",
+   "source": "aiact",
+   "section": "Article 73",
+   "quote": "not later than two days after",
+   "in": [
+    "not later than two days after becoming aware"
+   ]
+  },
+  {
+   "claim": "Deployer informs provider first",
+   "source": "aiact",
+   "section": "Article 26",
+   "quote": "immediately inform first the provider, and then the importer or distributor",
+   "in": [
+    "Deployers inform first the provider, and then the importer or distributor"
+   ]
+  },
+  {
+   "claim": "Annex III date",
+   "source": "aiact",
+   "section": "Article 113",
+   "quote": "2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III",
+   "in": [
+    "from 2 August 2026 to 2 December 2027"
+   ]
+  },
+  {
+   "claim": "Annex I date",
+   "source": "aiact",
+   "section": "Article 113",
+   "quote": "2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I",
+   "in": [
+    "Annex I products follow on 2 August 2028"
+   ]
+  },
+  {
+   "claim": "Original general date",
+   "source": "original",
+   "section": "Article 113",
+   "quote": "It shall apply from 2 August 2026",
+   "in": [
+    "moved the date for Annex III systems from 2 August 2026"
+   ]
+  },
+  {
+   "claim": "Original Annex I date",
+   "source": "original",
+   "section": "Article 113",
+   "quote": "Article 6(1) and the corresponding obligations in this Regulation shall apply from 2 August 2027",
+   "in": [
+    "(originally 2 August 2027)"
+   ]
+  },
+  {
+   "claim": "First date",
+   "source": "aiact",
+   "section": "Article 113",
+   "quote": "Chapters I and II shall apply from 2 February 2025",
+   "in": [
+    "the others have applied since 2 February 2025"
+   ]
+  },
+  {
+   "claim": "GPAI date",
+   "source": "aiact",
+   "section": "Article 113",
+   "quote": "shall apply from 2 August 2025, with the exception of Article 101",
+   "in": [
+    "governance and penalties followed on 2 August 2025"
+   ]
+  },
+  {
+   "claim": "Systems for authorities",
+   "source": "aiact",
+   "section": "Article 111",
+   "quote": "by 2 August 2030",
+   "in": [
+    "Systems for public authorities must comply by 2 August 2030"
+   ]
+  },
+  {
+   "claim": "Sandbox date",
+   "source": "aiact",
+   "section": "Article 57",
+   "quote": "operational by 2 August 2027",
+   "in": [
+    "at least one operational by 2 August 2027"
+   ]
+  },
+  {
+   "claim": "Original sandbox date",
+   "source": "original",
+   "section": "Article 57",
+   "quote": "operational by 2 August 2026",
+   "in": [
+    "(originally 2 August 2026)"
+   ]
+  },
+  {
+   "claim": "Whistleblowers",
+   "source": "aiact",
+   "section": "Article 87",
+   "quote": "Directive (EU) 2019/1937 shall apply",
+   "in": [
+    "Article 87 applies Directive (EU) 2019/1937"
+   ]
+  },
+  {
+   "claim": "Board",
+   "source": "aiact",
+   "section": "Article 65",
+   "quote": "one representative per Member State",
+   "in": [
+    "The AI Board has one representative per Member State"
+   ]
+  },
+  {
+   "claim": "National authorities",
+   "source": "aiact",
+   "section": "Article 70",
+   "quote": "at least one notifying authority and at least one market surveillance authority",
+   "in": [
+    "at least one notifying authority (for conformity assessment bodies) and at least one market surveillance authority"
+   ]
+  },
+  {
+   "claim": "EDPS",
+   "source": "aiact",
+   "section": "Article 70",
+   "quote": "the European Data Protection Supervisor shall act as the competent authority for their supervision",
+   "in": [
+    "the European Data Protection Supervisor acts as the competent authority"
+   ]
+  },
+  {
+   "claim": "AI Office competence",
+   "source": "aiact",
+   "section": "Article 75",
+   "quote": "exclusively competent for the supervision and enforcement",
+   "in": [
+    "Article 75 gives the AI Office exclusive competence"
+   ]
+  },
+  {
+   "claim": "Six months of real-world testing",
+   "source": "aiact",
+   "section": "Article 60",
+   "quote": "not longer than six months, which may be extended for an additional period of six months",
+   "in": [
+    "for up to six months, extendable by six"
+   ]
+  },
+  {
+   "claim": "Omnibus moves machinery to Section B",
+   "source": "omnibus",
+   "quote": "in Section B, the following point is added: '21. Regulation (EU) 2023/1230",
+   "in": [
+    "moved the Machinery Regulation from Section A to Section B of Annex I"
+   ]
+  },
+  {
+   "claim": "Codes of conduct",
+   "source": "aiact",
+   "section": "Article 95",
+   "quote": "environmental sustainability",
+   "in": [
+    "voluntary codes of conduct, including on environmental sustainability"
+   ]
+  },
+  {
+   "claim": "Presumption",
+   "source": "aiact",
+   "section": "Article 40",
+   "quote": "shall be presumed to be in conformity with the requirements",
+   "in": [
+    "Article 40 gives a presumption of conformity to the extent that the standard covers the requirement"
+   ]
+  },
+  {
+   "claim": "Purpose limitation",
+   "source": "gdpr",
+   "section": "Article 5",
+   "quote": "not further processed in a manner that is incompatible with those purposes",
+   "in": [
+    "may not be further processed in an incompatible way"
+   ]
+  },
+  {
+   "claim": "Minimisation",
+   "source": "gdpr",
+   "section": "Article 5",
+   "quote": "adequate, relevant and limited to what is necessary",
+   "in": [
+    "adequate, relevant and limited to what is necessary"
+   ]
+  },
+  {
+   "claim": "Article 22",
+   "source": "gdpr",
+   "section": "Article 22",
+   "quote": "obtain human intervention on the part of the controller, to express his or her point of view and to contest the decision",
+   "in": [
+    "obtain human intervention, express their view and contest the decision"
+   ]
+  },
+  {
+   "claim": "72 hours",
+   "source": "gdpr",
+   "section": "Article 33",
+   "quote": "not later than 72 hours after having become aware",
+   "in": [
+    "Article 33 GDPR sets 72 hours"
+   ]
+  },
+  {
+   "claim": "DPIA",
+   "source": "gdpr",
+   "section": "Article 35",
+   "quote": "likely to result in a high risk to the rights and freedoms of natural persons",
+   "in": [
+    "likely to result in a high risk to rights and freedoms"
+   ]
+  },
+  {
+   "claim": "Special categories",
+   "source": "gdpr",
+   "section": "Article 9",
+   "quote": "trade union membership",
+   "in": [
+    "trade union membership, genetic data"
+   ]
+  },
+  {
+   "claim": "GDPR maximum fine",
+   "source": "gdpr",
+   "section": "Article 83",
+   "quote": "20 000 000 EUR, or in the case of an undertaking, up to 4 %",
+   "in": [
+    "20 million or 4%"
+   ]
+  },
+  {
+   "claim": "Software is a product",
+   "source": "pld",
+   "section": "Article 4",
+   "quote": "it includes electricity, digital manufacturing files, raw materials and software",
+   "in": [
+    "The directive's definition of product includes software"
+   ]
+  },
+  {
+   "claim": "PLD date",
+   "source": "pld",
+   "section": "Article 2",
+   "quote": "after 9 December 2026",
+   "in": [
+    "It applies to products placed on the market after 9 December 2026"
+   ]
+  },
+  {
+   "claim": "PLD presumption",
+   "source": "pld",
+   "section": "Article 10",
+   "quote": "excessive difficulties, in particular due to technical or scientific complexity",
+   "in": [
+    "allows presumptions if the claimant faces excessive difficulties because of complexity"
+   ]
+  },
+  {
+   "claim": "PLD updates",
+   "source": "pld",
+   "section": "Article 11",
+   "quote": "a lack of software updates or upgrades necessary to maintain safety",
+   "in": [
+    "missing updates necessary to maintain safety"
+   ]
+  },
+  {
+   "claim": "Four-fifths rule",
+   "source": "us-uges",
+   "quote": "less than four-fifths",
+   "in": [
+    "below four-fifths (80%) of the highest rate"
+   ]
+  },
+  {
+   "claim": "Adverse action reasons",
+   "source": "us-regb",
+   "quote": "statement of specific reasons",
+   "in": [
+    "a statement of the specific reasons for adverse action"
+   ]
+  },
+  {
+   "claim": "FTC Act",
+   "source": "us-ftc",
+   "quote": "unfair or deceptive acts or practices in or affecting commerce, are hereby declared unlawful",
+   "in": [
+    "Section 5 of the FTC Act declares unfair or deceptive acts or practices in commerce unlawful"
+   ]
+  },
+  {
+   "claim": "NIST functions",
+   "source": "nist-core",
+   "quote": "four functions: govern, map, measure, and manage",
+   "in": [
+    "consists of Govern, Map, Measure and Manage"
+   ]
+  },
+  {
+   "claim": "Govern is cross-cutting",
+   "source": "nist-core",
+   "quote": "govern is a cross-cutting function",
+   "in": [
+    "infused throughout the other functions"
+   ]
+  },
+  {
+   "claim": "Inventory",
+   "source": "nist-core",
+   "quote": "Mechanisms are in place to inventory AI systems",
+   "in": [
+    "names an inventory (Govern 1.6)"
+   ]
+  },
+  {
+   "claim": "Executive responsibility",
+   "source": "nist-core",
+   "quote": "Executive leadership of the organization takes responsibility for decisions about risks",
+   "in": [
+    "executive leadership takes responsibility for decisions about AI risks"
+   ]
+  },
+  {
+   "claim": "Decommissioning",
+   "source": "nist-core",
+   "quote": "Govern 1.7 ... decommissioning",
+   "in": [
+    "NIST names it in Govern 1.7"
+   ]
+  },
+  {
+   "claim": "Go/no-go",
+   "source": "nist-core",
+   "quote": "initial go/no-go decision",
+   "in": [
+    "an initial go/no-go decision"
+   ]
+  },
+  {
+   "claim": "Valid and reliable",
+   "source": "nist-trust",
+   "quote": "Valid & Reliable is a necessary condition of trustworthiness",
+   "in": [
+    "'valid and reliable' as the necessary base"
+   ]
+  },
+  {
+   "claim": "Explainability",
+   "source": "nist-trust",
+   "quote": "Explainability refers to a representation of the mechanisms underlying AI systems' operation",
+   "in": [
+    "a representation of the mechanisms underlying a system's operation"
+   ]
+  },
+  {
+   "claim": "Confabulation",
+   "source": "nist-gai",
+   "quote": "Confabulation: The production of ... stated but erroneous or false content",
+   "in": [
+    "Confidently stated but erroneous or false content"
+   ]
+  },
+  {
+   "claim": "OECD dates",
+   "source": "oecd",
+   "quote": "initially adopted in 2019 and updated in May 2024",
+   "in": [
+    "adopted in 2019 and updated in 2024"
+   ]
+  },
+  {
+   "claim": "OECD robustness",
+   "source": "oecd",
+   "quote": "Robustness, security and safety",
+   "in": [
+    "Robustness, security and safety"
+   ]
+  },
+  {
+   "claim": "Trustworthy AI",
+   "source": "hleg",
+   "quote": "(1) lawful ... (2) ethical ... (3) robust",
+   "in": [
+    "Trustworthy AI should be lawful, ethical and robust"
+   ]
+  },
+  {
+   "claim": "ISO/IEC 42001",
+   "source": "iso42001",
+   "quote": "establishing, implementing, maintaining and continually improving an AI (artificial intelligence) management system",
+   "in": [
+    "establishing, implementing, maintaining and continually improving an AI management system"
+   ]
+  },
+  {
+   "claim": "ISO/IEC 23894",
+   "source": "iso23894",
+   "quote": "manage risk specifically related to AI",
+   "in": [
+    "managing risk specifically related to AI"
+   ]
+  },
+  {
+   "claim": "ISO/IEC 22989",
+   "source": "iso22989",
+   "quote": "establishes terminology for AI and describes concepts in the field of AI",
+   "in": [
+    "establishes terminology and describes concepts in the field of AI"
+   ]
+  },
+  {
+   "claim": "ISO/IEC 42005",
+   "source": "iso42005",
+   "quote": "impact assessments for individuals and societies",
+   "in": [
+    "AI system impact assessments for individuals and societies"
+   ]
+  },
+  {
+   "claim": "ISO/IEC TR 24368",
+   "source": "iso24368",
+   "quote": "is not intended to advocate for any specific set of values",
+   "in": [
+    "doesn't advocate any specific set of values"
+   ]
+  },
+  {
+   "claim": "CEN/CLC/TR 18115",
+   "source": "tr18115",
+   "quote": "with a focus on data and data life cycles",
+   "in": [
+    "with a focus on data and data life cycles"
+   ]
+  },
+  {
+   "claim": "EN 18286 reference",
+   "source": "en18286",
+   "quote": "EN 18286:2026 Artificial intelligence - Quality management system for EU AI Act regulatory purposes",
+   "in": [
+    "quality management system for EU AI Act regulatory purposes"
+   ]
+  },
+  {
+   "claim": "JTC 21",
+   "source": "jtc21",
+   "quote": "Joint Technical Committee 21 (JTC 21)",
+   "in": [
+    "CEN and CENELEC's Joint Technical Committee 21"
+   ]
+  },
+  {
+   "claim": "EXIN questions and pass mark",
+   "source": "exin",
+   "quote": "65% (26/40 questions)",
+   "in": [
+    "EXIN's pass mark is 65% (26 of 40)"
+   ]
+  },
+  {
+   "claim": "EXIN duration",
+   "source": "exin",
+   "quote": "Exam duration: 90 minutes",
+   "in": [
+    "exam exin: 40 questions, 90 minutes"
+   ]
+  },
+  {
+   "claim": "EXIN weights",
+   "source": "exin",
+   "quote": "6. Frameworks to support compliance 20%",
+   "in": [
+    "6. Frameworks to support compliance: 20%"
+   ]
+  },
+  {
+   "claim": "PECB pass mark",
+   "source": "pecb",
+   "quote": "The passing score of the exam is 70%",
+   "in": [
+    "PECB's passing score is 70%"
+   ]
+  },
+  {
+   "claim": "PECB questions",
+   "source": "pecb",
+   "quote": "the exam contains 80 multiple-choice",
+   "in": [
+    "exam pecb: 80 questions, 180 minutes"
+   ]
+  },
+  {
+   "claim": "PECB duration",
+   "source": "pecb-brochure",
+   "quote": "Duration: 3 hours",
+   "in": [
+    "exam pecb: 80 questions, 180 minutes"
+   ]
+  },
+  {
+   "claim": "AIGP blueprint version",
+   "source": "aigp",
+   "quote": "VERSION 2.1 Effective date: 2 February 2026",
+   "in": [
+    "Body of Knowledge 2.1 (in effect since 2 February 2026)"
+   ]
+  },
+  {
+   "claim": "A4Q pass mark and time",
+   "source": "a4q",
+   "quote": "60 minutes (plus 15 minutes for non-native speakers)",
+   "in": [
+    "exam a4q: 40 questions, 60 minutes"
+   ]
+  }
+ ]
+}

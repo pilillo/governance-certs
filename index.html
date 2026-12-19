@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Governance Certs</title>
+<meta name="description" content="Free courses for governance certifications: short lessons, 10-question sprints with explanations, spaced review and timed mock exams.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hub.css">
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Governance Certs <span class="sub">Prepare for governance certifications in short sprints</span></h1>
+  <p class="lead">Read a 4-minute lesson, test it with a 10-question sprint, see why every answer is right or wrong, and let the questions you miss come back on a spaced schedule. Then take a timed mock exam built like the real one.</p>
+</div></header>
+<main class="band"><div class="wrap">
+  <div class="grid" id="courses"></div>
+</div></main>
+<footer class="band"><div class="wrap">Progress is saved in this browser only. All questions are original. Not affiliated with any certifier.</div></footer>
+<script>
+// Add a course: one entry here, plus a folder with its own index.html. key = storage_key in the trainer's course.json.
+const COURSES = [
+  {path: "ai-act/", code: "AI Act", name: "EU AI Act and AI governance", exams: ["EXIN AICP", "PECB EU AI Governance Professional", "IAPP AIGP", "A4Q AI Compliance"], key: "governance-ai-act-v1"}
+];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const answered = key => { try { const st = JSON.parse(localStorage.getItem(key)); return st && st.s ? Object.keys(st.s).length : 0; } catch (e) { return 0; } };
+document.getElementById("courses").innerHTML = COURSES.map(c => {
+  const n = answered(c.key);
+  return `<a class="card" href="${c.path}"><div class="code">${esc(c.code)}</div><div class="name">${esc(c.name)}</div>
+    <p>Prepares for ${c.exams.map(esc).join(", ")}.</p>
+    <div class="meta">${n ? `${n} questions answered so far` : "Not started"}</div></a>`;
+}).join("") + `<div class="card soon"><div class="code">+</div><div class="name">More governance courses</div><p>Coming soon.</p></div>`;
+</script>
+</body>
+</html>

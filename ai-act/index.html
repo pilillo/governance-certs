@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EU AI Act · Governance Certs</title>
+<meta name="description" content="Compare the main EU AI Act and AI governance certifications (EXIN, PECB, IAPP, A4Q) and prepare for all of them with one course.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../hub.css">
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <a class="crumb" href="../">← All courses</a>
+  <h1>EU AI Act <span class="sub">One course, four certifications</span></h1>
+  <p class="lead">The exams overlap, so you study once. The lessons and questions are shared, and each certification has its own mock exam with the real length and time, and the published topic weights (A4Q publishes none, so those are approximated). Choose your exam in the trainer and it leaves out what that exam doesn't cover.</p>
+  <p><a class="btn" href="trainer/">Open the trainer</a> <span class="meta" id="prog"></span></p>
+</div></header>
+<main class="band"><div class="wrap">
+  <h2>Go straight to a mock exam</h2>
+  <div class="grid" id="exams"></div>
+
+  <h2>Which certification suits you?</h2>
+  <div class="scroll"><table>
+    <thead><tr><th></th><th>EXIN AICP</th><th>PECB EU AI Governance Professional</th><th>IAPP AIGP</th><th>A4Q AI Compliance</th></tr></thead>
+    <tbody>
+      <tr><th>Focus</th><td>The AI Act, with GDPR, ethics, sector cases and standards</td><td>Implementing the AI Act in an organisation</td><td>AI governance worldwide; the AI Act is a small part</td><td>The AI Act from start to finish, compact</td></tr>
+      <tr><th>Questions</th><td>40</td><td>80 (three options each)</td><td>100</td><td>40</td></tr>
+      <tr><th>Time</th><td>90 minutes</td><td>3 hours</td><td>3 hours</td><td>60 minutes (+15 for non-native speakers)</td></tr>
+      <tr><th>Pass mark</th><td>65%</td><td>70%</td><td>Not stated in its guides</td><td>65%</td></tr>
+      <tr><th>Open book</th><td>Text of the AI Act only</td><td>AI Act, course material, own notes</td><td>Check with IAPP</td><td>Check with iSQI</td></tr>
+      <tr><th>Course required</th><td><b>Yes</b>, accredited training with practical assignments</td><td>Check with PECB; the full title also needs professional experience</td><td>Check with IAPP</td><td>No, self-study is possible</td></tr>
+      <tr><th>Good for</th><td>Compliance and quality managers, data protection officers</td><td>People who run a compliance project</td><td>Privacy and governance people who work internationally</td><td>A first, quick certificate</td></tr>
+      <tr><th>Source</th><td><a href="https://www.exin.com/technologies-software/exin-bcs-artificial-intelligence/exin-artificial-intelligence-compliance-professional/">exin.com</a></td><td><a href="https://pecb.com/pdf/candidate-handbooks/pecb-candidate-handbook-eu-ai-gp.pdf">Candidate handbook</a></td><td><a href="https://iapp.org/certify/aigp">iapp.org</a></td><td><a href="https://isqi.org/A4Q-AI-Compliance-EU-AI-Act/AI-C">isqi.org</a></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Details were checked in December 2026. Certifiers change formats and prices, so look at their page before you book. "Good for" is our own assessment.</p>
+
+  <h2>Mind the version of the law</h2>
+  <p class="note">Regulation (EU) 2026/1744 amended the AI Act in July 2026. For example, the rules for high-risk systems in Annex III now apply from 2 December 2027 instead of 2 August 2026. The course teaches the law in force and marks what changed, because an exam may still use the original text. Ask your certifier which version its exam follows.</p>
+</div></main>
+<footer class="band"><div class="wrap">All questions are original. Not affiliated with EXIN, PECB, IAPP, A4Q or iSQI. Study material, not legal advice. Progress is saved in this browser only.</div></footer>
+<script>
+const EXAMS = [
+  {id: "exin", code: "EXIN", name: "AI Compliance Professional", meta: "40 questions · 90 min"},
+  {id: "pecb", code: "PECB", name: "EU AI Governance Professional", meta: "80 questions · 3 hours"},
+  {id: "aigp", code: "AIGP", name: "IAPP AI Governance Professional", meta: "100 questions · 3 hours"},
+  {id: "a4q", code: "A4Q", name: "AI Compliance (EU AI Act)", meta: "40 questions · 60 min"}
+];
+document.getElementById("exams").innerHTML = EXAMS.map(e => `<a class="card" href="trainer/#exam-${e.id}"><div class="code">${e.code}</div><div class="name">${e.name}</div><div class="meta">${e.meta}</div></a>`).join("");
+try {
+  const st = JSON.parse(localStorage.getItem("governance-ai-act-v1"));
+  if (st && st.s && Object.keys(st.s).length) document.getElementById("prog").textContent = `${Object.keys(st.s).length} questions answered, ${Object.keys(st.read || {}).length} lessons read`;
+} catch (e) {}
+</script>
+</body>
+</html>

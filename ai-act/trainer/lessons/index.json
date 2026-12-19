@@ -1,0 +1,378 @@
+[
+ {
+  "id": "purpose",
+  "title": "What the AI Act is and when it applies",
+  "domain": "act",
+  "topic": "scope",
+  "minutes": 4,
+  "file": "01-purpose-scope.md",
+  "keys": [
+   "scope",
+   "excluded",
+   "definition",
+   "infers",
+   "literacy",
+   "gdpr",
+   "outside",
+   "research"
+  ]
+ },
+ {
+  "id": "roles",
+  "title": "The roles: provider, deployer and the supply chain",
+  "domain": "act",
+  "topic": "scope",
+  "minutes": 4,
+  "file": "02-roles.md",
+  "keys": [
+   "importer",
+   "distributor",
+   "operator",
+   "making available",
+   "deployer uses an ai system"
+  ]
+ },
+ {
+  "id": "prohibited",
+  "title": "Prohibited practices",
+  "domain": "act",
+  "topic": "prohibited",
+  "minutes": 4,
+  "file": "03-prohibited.md",
+  "keys": [
+   "prohibited"
+  ]
+ },
+ {
+  "id": "highrisk",
+  "title": "Is it high-risk?",
+  "domain": "act",
+  "topic": "highrisk",
+  "minutes": 5,
+  "file": "04-high-risk.md",
+  "keys": [
+   "high-risk"
+  ]
+ },
+ {
+  "id": "requirements",
+  "title": "What a high-risk system must be able to do",
+  "domain": "act",
+  "topic": "requirements",
+  "minutes": 5,
+  "file": "05-requirements.md",
+  "keys": [
+   "risk management",
+   "data",
+   "logs",
+   "instructions",
+   "bias",
+   "accuracy",
+   "documentation",
+   "article 9",
+   "article 10",
+   "article 14",
+   "article 15"
+  ]
+ },
+ {
+  "id": "quality",
+  "title": "The provider's quality management system",
+  "domain": "act",
+  "topic": "requirements",
+  "minutes": 3,
+  "file": "06-quality.md",
+  "keys": [
+   "quality management",
+   "article 17",
+   "accountability framework",
+   "size of the provider",
+   "start-up provides"
+  ]
+ },
+ {
+  "id": "operators",
+  "title": "Duties along the value chain",
+  "domain": "act",
+  "topic": "operators",
+  "minutes": 5,
+  "file": "07-operators.md",
+  "keys": [
+   "provider"
+  ]
+ },
+ {
+  "id": "gpai",
+  "title": "General-purpose AI models",
+  "domain": "act",
+  "topic": "gpai",
+  "minutes": 5,
+  "file": "08-gpai.md",
+  "keys": [
+   "general-purpose"
+  ]
+ },
+ {
+  "id": "governance",
+  "title": "Who supervises, and who may complain?",
+  "domain": "act",
+  "topic": "enforce",
+  "minutes": 4,
+  "file": "09-governance.md",
+  "keys": [
+   "board",
+   "authority must",
+   "sandbox",
+   "whistleblower",
+   "representative per",
+   "notifying",
+   "supervisor",
+   "ai office supervise",
+   "single point"
+  ]
+ },
+ {
+  "id": "incidents",
+  "title": "Incidents, fines and the calendar",
+  "domain": "act",
+  "topic": "enforce",
+  "minutes": 5,
+  "file": "10-incidents-penalties.md",
+  "keys": [
+   "fine",
+   "eur",
+   "turnover",
+   "incident",
+   "days",
+   "2027",
+   "2026",
+   "2025",
+   "tier",
+   "becoming aware"
+  ]
+ },
+ {
+  "id": "gdpr",
+  "title": "GDPR for AI",
+  "domain": "trust",
+  "topic": "gdpr",
+  "minutes": 5,
+  "file": "11-gdpr.md",
+  "keys": [
+   "gdpr"
+  ]
+ },
+ {
+  "id": "transparency",
+  "title": "Transparency and traceability",
+  "domain": "trust",
+  "topic": "transparency",
+  "minutes": 4,
+  "file": "12-transparency.md",
+  "keys": [
+   "transparency"
+  ]
+ },
+ {
+  "id": "ethics",
+  "title": "Ethical principles and bias",
+  "domain": "trust",
+  "topic": "ethics",
+  "minutes": 4,
+  "file": "13-ethics.md",
+  "keys": [
+   "bias",
+   "guidelines",
+   "trustworthy",
+   "proxy",
+   "loop",
+   "accountab",
+   "explain",
+   "accuracy",
+   "conduct"
+  ]
+ },
+ {
+  "id": "fria",
+  "title": "Fundamental rights impact assessment",
+  "domain": "trust",
+  "topic": "ethics",
+  "minutes": 4,
+  "file": "14-fria.md",
+  "keys": [
+   "fria",
+   "fundamental rights impact",
+   "article 27",
+   "non-discrimination"
+  ]
+ },
+ {
+  "id": "sectors",
+  "title": "The AI Act in practice, sector by sector",
+  "domain": "practice",
+  "topic": "sectors",
+  "minutes": 5,
+  "file": "15-sectors.md",
+  "keys": [
+   "sector"
+  ]
+ },
+ {
+  "id": "standards",
+  "title": "Standards that help you comply",
+  "domain": "frameworks",
+  "topic": "standards",
+  "minutes": 4,
+  "file": "16-standards.md",
+  "keys": [
+   "standard"
+  ]
+ },
+ {
+  "id": "nist",
+  "title": "NIST AI RMF and the OECD Principles",
+  "domain": "frameworks",
+  "topic": "nist",
+  "minutes": 4,
+  "file": "17-nist-oecd.md",
+  "keys": [
+   "nist"
+  ]
+ },
+ {
+  "id": "basics",
+  "title": "AI basics for governance people",
+  "domain": "programme",
+  "topic": "program",
+  "minutes": 4,
+  "file": "18-ai-basics.md",
+  "keys": [
+   "learning",
+   "agent",
+   "opaque",
+   "opacity",
+   "probabilistic",
+   "society",
+   "software"
+  ]
+ },
+ {
+  "id": "programme",
+  "title": "Building an AI governance programme",
+  "domain": "programme",
+  "topic": "program",
+  "minutes": 4,
+  "file": "19-programme.md",
+  "keys": [
+   "policy",
+   "policies",
+   "inventory",
+   "committee",
+   "management",
+   "audit",
+   "governance",
+   "training",
+   "tolerance",
+   "by design",
+   "impact assessment",
+   "approval process"
+  ]
+ },
+ {
+  "id": "otherlaws",
+  "title": "Other laws that apply to AI",
+  "domain": "programme",
+  "topic": "otherlaws",
+  "minutes": 5,
+  "file": "20-other-laws.md",
+  "keys": [
+   "law"
+  ]
+ },
+ {
+  "id": "design",
+  "title": "Governing design, data and training",
+  "domain": "programme",
+  "topic": "develop",
+  "minutes": 5,
+  "file": "21-design-data.md",
+  "keys": [
+   "data set",
+   "training data",
+   "overfit",
+   "recall",
+   "metric",
+   "fairness",
+   "lineage",
+   "label",
+   "purpose",
+   "residual",
+   "severity",
+   "people affected"
+  ]
+ },
+ {
+  "id": "release",
+  "title": "Testing, securing and releasing",
+  "domain": "programme",
+  "topic": "develop",
+  "minutes": 4,
+  "file": "22-test-release.md",
+  "keys": [
+   "attack",
+   "red team",
+   "model card",
+   "release",
+   "version",
+   "shadow",
+   "canary",
+   "inject",
+   "interpretability",
+   "retrain",
+   "documentation"
+  ]
+ },
+ {
+  "id": "choose",
+  "title": "Choosing and buying AI",
+  "domain": "programme",
+  "topic": "deploy",
+  "minutes": 4,
+  "file": "23-deploy.md",
+  "keys": [
+   "vendor",
+   "contract",
+   "fine-tuning",
+   "rag",
+   "retrieval",
+   "cloud",
+   "on-premise",
+   "proprietary",
+   "small",
+   "workforce",
+   "law firm"
+  ]
+ },
+ {
+  "id": "monitor",
+  "title": "Monitoring, incidents and switching off",
+  "domain": "programme",
+  "topic": "deploy",
+  "minutes": 4,
+  "file": "24-monitor.md",
+  "keys": [
+   "drift",
+   "incident",
+   "baseline",
+   "monitor",
+   "deactivat",
+   "override",
+   "automation bias",
+   "audit",
+   "reassess",
+   "decommission",
+   "function creep",
+   "report"
+  ]
+ }
+]
